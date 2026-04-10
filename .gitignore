@@ -1,0 +1,18 @@
+# Database file (will be auto-created)
+employees.db
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+.env
+
+# IDE files
+.vscode/
+.idea/
+*.code-workspace
