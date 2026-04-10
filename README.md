@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Employee Database Management System
 
 A command-line CRUD application to manage employee records, built using **Python** and **SQLite (SQL)**.
@@ -104,3 +105,6 @@ CREATE TABLE employees (
 ## License
 
 This project is open source and available under the [MIT License](LICENSE).
+=======
+# employee-database-management
+>>>>>>> a874f6699f092e29583260279836f98857d44676
